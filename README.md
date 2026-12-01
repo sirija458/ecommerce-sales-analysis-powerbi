@@ -39,3 +39,13 @@ An interactive E-Commerce Sales Analysis Dashboard created using Microsoft Power
 
 ## Project Objective
 To analyze e-commerce sales data and understand sales performance through interactive dashboards and visualizations.
+
+
+## Dashboard Screenshots
+
+### Sales Overview
+![Sales Overview](sales-overview.png)
+
+### Detailed Sales Analysis
+![Detailed Analysis](detailed-analysis.png)
+
